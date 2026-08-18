@@ -319,10 +319,34 @@ export const projects = [
     },
     isFlagship: true,
   },
+  {
+    id: "AI-Resume Analyzer",
+    number: "02",
+    badge: "⭐ Featured Project",
+    title: "AI-Resume Analyzer",
+    description:
+      "Developed a full-stack MERN application that analyzes resumes against job descriptions, extracts relevant skills and keywords, and provides personalized feedback to improve resume quality.",
+    techTags: [
+     "MongoDB",
+     "Express.js",
+      "React.js",
+      "Node.js",
+      "Python",
+      "Natural Language Processing (NLP)",
+      "REST APIs",
+      "JSON",
+      "Multer",
+      "PDF Parsing"
+    ],
+    links: {
+      demo: null,
+    },
+    isFlagship: true,
+  },
 
   {
     id: "packet-analyzer",
-    number: "02",
+    number: "03",
     badge: "Networking Project",
     title: "Network Packet Analyzer",
     description:
@@ -343,7 +367,7 @@ export const projects = [
 
   {
     id: "portfolio",
-    number: "03",
+    number: "04",
     badge: "Personal Portfolio",
     title: "Developer Portfolio Website",
     description:
@@ -364,7 +388,7 @@ export const projects = [
 
   {
     id: "face-recognition",
-    number: "04",
+    number: "05",
     badge: "AI Project",
     title: "Automated Face Recognition System",
     description:
@@ -385,7 +409,7 @@ export const projects = [
 
   {
     id: "library-management",
-    number: "05",
+    number: "06",
     badge: "Database Project",
     title: "College Library Management System",
     description:
@@ -405,7 +429,7 @@ export const projects = [
 
   {
     id: "powerbi-dashboard",
-    number: "06",
+    number: "07",
     badge: "Data Analytics",
     title: "Power BI Interactive Dashboard",
     description:
